@@ -11,14 +11,31 @@ const book = {
 // 1) No formatting
 const s1 = JSON.stringify(book);
 console.log(s1);
+/*
+{"title":"The Pragmatic Programmer","author":"Hunt & Thomas","year":1999}
+*/
 
 // 2) 2-space indentation
 const s2 = JSON.stringify(book, null, 2);
 console.log(s2);
+/*
+{
+  "title": "The Pragmatic Programmer",
+  "author": "Hunt & Thomas",
+  "year": 1999
+}
+*/
 
 // 3) Tab indentation
 const s3 = JSON.stringify(book, null, "\t");
 console.log(s3);
+/*
+{
+	"title": "The Pragmatic Programmer",
+	"author": "Hunt & Thomas",
+	"year": 1999
+}
+*/
 ```
 
 ## 2 — Stringify with Replacer (array)
